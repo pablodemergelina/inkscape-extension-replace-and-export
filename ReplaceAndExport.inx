@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <_name>Replace and export</_name>
+  <id>pablodemergelina.inkscape.replaceandexport</id>
+  <dependency type="executable" location="extensions">ReplaceAndExport.py</dependency>
+  <label appearance="header">Overview</label>
+  <label> This extension facilitates batch card production by performing search-and-replace
+    operations on
+    current SVG document using a CSV dataset, and exporting the resulting assets.</label>
+  <label appearance="header">Functionality</label>
+  <label>It iterates through each row of the provided CSV list (headers, datatypes, rows), in
+    order to: search for header strings within the raw SVG source, replace
+    matches with corresponding row data values, save document as a distinct SVG file,
+    optionally export to the target image format. Each CSV row generates a unique output
+    file.</label>
+  <label appearance="header">Considerations</label>
+  <label>Since this extension performs direct manipulation of raw SVG code rather than
+    rendering-based text replacement, all SVG elements are susceptible to be replaced. Ensure header
+    strings are unique placeholders that will not match unintended SVG elements or attributes.</label>
+  <spacer size="3" />
+  <separator />
+  <label appearance="header">Parameters</label>
+  <param name="csv_file" type="path" mode="file" filetypes="csv" gui-text="CSV dataset" />
+  <!-- <param name="export_png" type="optiongroup" appearance="radio"
+    gui-text="Export to PNG">
+    <option value="1" default="true">Yes</option>
+    <option value="0">No</option>
+  </param> -->
+  <spacer size="3" />
+  <hbox>
+    <label>Export DPI</label>
+    <param name="dpi" type="int" min="300" max="3200" gui-text="" appearance="full">900</param>
+  </hbox>
+  <hbox>
+    <spacer size="5" />
+    <param name="export_png" type="bool" gui-text="Export to PNG">true</param>
+  </hbox>
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu _name="Boardgames" />
+    </effects-menu>
+  </effect>
+  <script>
+    <command reldir="extensions" interpreter="python">ReplaceAndExport.py</command>
+  </script>
+</inkscape-extension>

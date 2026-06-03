@@ -1,0 +1,6 @@
+filename,skip,###edition###,###title###,###subtitle###,###line1###,###line2###,###line3###,icons/progress-help.svg,images/anger-symbol.png,fbf719,30c5ff,5de23c
+STRING,BOOLEAN,STRING,STRING,STRING,STRING,STRING,STRING,STRING,STRING,COLOR,COLOR,COLOR
+en_alien,0,'EXAMPLE' EDITION,ALIEN,,This character depicts a,classic extraterrestrial being,characterized by its iconic skin,../icons/bolt.svg,../images/alien.png,f5c211,f5c211,f5c211
+en_cowboy,0,'EXAMPLE' EDITION,COWBOY,HAT FACE,,Classic brown leather hat,,../icons/user.svg,../images/cowboy-hat-face.png,c01c28,813d9c,1c71d8
+en_drooling,0,'EXAMPLE' EDITION,DROOLING,,This character is skipped,so you will not see until,you change the 1 to 0,../icons/ban.svg,../images/drooling-face.png,c0bfbc,c0bfbc,c0bfbc
+en_screaming,0,'EXAMPLE' EDITION,SCREAMING,IN FEAR,This character portrays,"a face with wide, white eyes,",and hands against its cheeks,../icons/heartbeat.svg,../images/face-screaming-in-fear.png,c01c28,c01c28,c01c28
