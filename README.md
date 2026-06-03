@@ -39,13 +39,22 @@ You must restart Inkscape after copying the files to your Inkscape extension fol
 ## Example
 
 After installing the extension you can test how it works with the provided example. 
+
 1. Download the folder `example`
+
 2. Open the SVG file `template.svg`
+
+<img src="https://github.com/pablodemergelina/inkscape-extension-replace-and-export/blob/main/assets/example-svg.png" alt="SVG Template" width="600" />
+
 3. On Inkscape, go to `Extensions/Boardgames/Replace and export`
+
 4. On CSV dataset select the CSV file `replacements.csv`
+
+<img src="https://github.com/pablodemergelina/inkscape-extension-replace-and-export/blob/main/assets/example-csv.png" alt="CSV Dataset" width="600" />
+
 5. Click on `Apply` and check resulting assets inside `cards` folder
 
-![Complete example process](https://github.com/DerElam/inkscape-extension-playing-cards/blob/master/images/settings_foldline.png)
+<img src="https://github.com/pablodemergelina/inkscape-extension-replace-and-export/blob/main/assets/example-output.png" alt="Exported Cards" width="600" />
 
 
 
